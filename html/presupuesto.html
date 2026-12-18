@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presupuesto</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/presupuesto.js" defer></script>
+</head>
+
+<body class="presupuesto-page">
+<div class="menu container menu-fijo">
+                <a href="#" class="logo">
+                    <img src="../IMAGENES/bg.jpg" width="100" height="100" alt="">
+                </a>
+                <input type="checkbox" id="menu">
+                <label for="menu">
+                    <img src="../IMAGENES/menu.jpg" width="45" height="45" alt="">
+                </label>
+                <nav class="navbar">
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="index.html#Servicios">Servicios</a></li>
+                        <li><a href="index.html#lista-1">Productos</a></li>
+                        <li><a href="html/presupuesto.html">Presupuesto</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </nav>
+               
+
+            </div>
+    <header class="presupuesto-header">
+        <h1>Solicita tu presupuesto</h1>
+        <p>Personaliza tu pedido y calcula tu presupuesto.</p>
+        <a href="index.html" class="btn-1">Volver al inicio</a>
+    </header>
+
+    <main class="presupuesto-container">
+
+        <form id="formulario-presupuesto">
+
+
+            <fieldset>
+                <legend>1. Datos de contacto</legend>
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre"
+                    maxlength="15" pattern="[A-Za-zÁÉÍÓÚÜÑáéíóúüñ ]+"
+                    placeholder="Introduce tu nombre" required>
+
+                <label for="apellidos">Apellidos:</label>
+                <input type="text" id="apellidos" name="apellidos"
+                    maxlength="40" pattern="[A-Za-zÁÉÍÓÚÜÑáéíóúüñ ]+"
+                    placeholder="Introduce tus apellidos" required>
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono"
+                    maxlength="9" pattern="[0-9]{9}"
+                    placeholder="Ejemplo: 612345678" required>
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email"
+                    placeholder="ejemplo@gmail.com" required>
+
+            </fieldset>
+
+
+            <!-- SEGUNDA PARTE: PRESUPUESTO -->
+
+            <fieldset>
+                <legend>2. Presupuesto</legend>
+
+                <label for="producto">Elige un producto:</label>
+
+                <select id="producto" name="producto" required>
+                    <option value="">Selecciona un producto</option>
+                    <option value="20">Producto básico 50ml- 20 €</option>
+                    <option value="40">Producto estándar 100ml - 40 €</option>
+                    <option value="150">Producto estándar+ 500ml - 150 €</option>
+                    <option value="200">Producto premium 1000ml - 200 €</option>
+                </select>
+
+
+                <label for="plazo">Plazo de entrega (días):</label>
+
+                <input type="number" id="plazo" name="plazo"
+                    min="1" max="365" placeholder="Número de días"
+                    required>
+
+                <p class="ayuda">
+                    Hasta 7 días: 10% de descuento.<br>
+                    De 8 a 15 días: 5% de descuento.<br>
+                    Más de 15 días: sin descuento.
+                </p>
+
+
+                <h1>Extras disponibles:</h1>
+
+                <div class="extras">
+                    <label>
+                        <input type="checkbox" class="extra" value="50">
+                        Envío especial (+50 €)
+                    </label>
+
+                    <label>
+                        <input type="checkbox" class="extra" value="80">
+                        Envio especial + estuche (+80 €)
+                    </label>
+
+                    <label>
+                        <input type="checkbox" class="extra" value="100">
+                        Envio especial + estuche + espejo (+100 €)
+                    </label>
+                </div>
+
+
+                <!-- PRESUPUESTO AUTOMÁTICO -->
+
+                <div class="resultado-presupuesto">
+                    <h1>Presupuesto final</h1>
+
+                    <p id="desglose">Selecciona tus opciones.</p>
+
+                    <div class="total">
+                        Total: <span id="total">0,00 €</span>
+                    </div>
+                </div>
+
+            </fieldset>
+
+
+            <!-- CONDICIONES Y ENVÍO -->
+
+            <fieldset>
+                <legend>3. Condiciones y envío</legend>
+
+                <label class="condiciones">
+                    <input type="checkbox" id="privacidad" required>
+                    Acepto las condiciones de privacidad.
+                </label>
+
+                <button type="submit" class="btn-2">
+                    Enviar presupuesto
+                </button>
+
+                <button type="reset" class="btn-reset">
+                    Limpiar formulario
+                </button>
+
+            </fieldset>
+
+        </form>
+
+    </main>
+
+
+<footer class="footer">
+    <div class="footer-content container">
+
+        <div class="link">
+            <h1>Redes sociales</h1>
+
+            <a href="https://www.instagram.com/" target="_blank">
+                <img src="../IMAGENES/instagram.jpeg" width="100" height="40" alt="Instagram">
+                Instagram
+            </a>
+
+            <a href="https://www.facebook.com/" target="_blank">
+                <img src="../IMAGENES/facebook.jpeg" width="100" height="40" alt="Facebook">
+                Facebook
+            </a>
+
+            <a href="https://www.tiktok.com/" target="_blank">
+                <img src="../IMAGENES/tiktok.png" width="100" height="40" alt="TikTok">
+                TikTok
+            </a>
+        </div>
+
+        <div class="link">
+            <h1>Dirección</h1>
+            <p>Plaza del sol</p>
+            <p>Madrid</p>
+            <p>España</p>
+        </div>
+
+        <div class="link">
+            <h1>Información legal</h1>
+            <a href="aviso-legal.html">Aviso legal</a>
+            <a href="contacto.html">Contacto</a>
+        </div>
+
+    </div>
+
+    <div class="footer-copy">
+        <p>© 2026 Priscila´s Lumiere. Todos los derechos reservados.</p>
+    </div>
+
+             <div class="link">
+                 <div class="descarga">
+                <a href="http://www.appstore.com" target="black">
+                    <img src="../IMAGENES/APP-STORE.jpeg" width="100" height="40" alt="">
+                </a>
+                <a href="http://googleplay.com" target="black">
+                <img src="../IMAGENES/google-store.png" width="100" height="40" alt="">
+                </a>
+            </div>
+            
+        </div>
+    </footer>
+</body>
+
+</html>

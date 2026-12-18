@@ -1,0 +1,17 @@
+[
+    {
+        "titulo": "Nuevos productos disponibles",
+        "fecha": "14/12/2026",
+        "descripcion": "Ya puedes descubrir nuestros nuevos productos."
+    },
+    {
+        "titulo": "Ofertas especiales",
+        "fecha": "10/12/2026",
+        "descripcion": "Tenemos nuevas promociones para nuestros clientes."
+    },
+    {
+        "titulo": "Novedades de nuestra tienda",
+        "fecha": "05/12/2026",
+        "descripcion": "Descubre todas las novedades de nuestra tienda."
+    }
+]
